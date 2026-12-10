@@ -13,3 +13,8 @@ https://nilenzo.com/*       https://nilenso.com/:splat  301!
 # removed. Contact details live in the footer on every page.
 /jobs/more   /jobs/       301
 /contact     /#contact    301
+
+# Pages on blog.nilenso.com show author photos from /images/people/. Since
+# people can move to alumni, Netlify serves any photo missing from
+# /images/people/ from /images/alumni/ instead.
+/images/people/*  /images/alumni/:splat  200
