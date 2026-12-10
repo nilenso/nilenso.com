@@ -29,8 +29,8 @@
         {% for talk in data.talks %}
             <div class="talk-item sm:flex py-6 border-t">
                 {% set thumb_base = "images/talks/" ~ talk.youtube_id ~ ".jpg" %}
-                {% set thumb_sm = resize_image(path=thumb_base, width=320, op="fit_width", quality=70) %}
-                {% set thumb_lg = resize_image(path=thumb_base, width=640, op="fit_width", quality=70) %}
+                {% set thumb_sm = resize_image(path=thumb_base, width=320, op="fit_width", quality=70, format="webp") %}
+                {% set thumb_lg = resize_image(path=thumb_base, width=640, op="fit_width", quality=70, format="webp") %}
                 <figure onclick="showVideo(this)"
                         class="min-w-full md:min-w-max lg:min-w-max xl:min-w-max cursor-pointer">
                     <img alt="{{ talk.title }}"
