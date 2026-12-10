@@ -177,6 +177,12 @@ picture = "images/alumni/soumya.webp"
 name = "Soumya Pillai"
 
 [[people]]
+picture = "images/alumni/srihari.webp"
+github = "http://github.com/ssrihari"
+name = "Srihari Sriraman"
+link = "https://x.com/SrihariSriraman"
+
+[[people]]
 nick = "srushti"
 picture = "images/alumni/srushti.webp"
 github = "http://github.com/srushti"
