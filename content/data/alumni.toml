@@ -54,7 +54,7 @@ name = "Asif Kalam"
 link = "https://x.com/asifskalam"
 
 [[people]]
-picture = "images/people/atharva.webp"
+picture = "images/alumni/atharva.webp"
 github = "https://github.com/tfidfwastaken"
 name = "Atharva Raykar"
 link = "https://x.com/AtharvaRaykar"
@@ -134,7 +134,7 @@ link = "https://x.com/samratmansingh"
 
 [[people]]
 nick = "sandy"
-picture = "images/people/sandilya.webp"
+picture = "images/alumni/sandilya.webp"
 github = "https://github.com/jysandy"
 name = "Sandilya Jandhyala"
 link = "https://www.linkedin.com/in/jysandy/"
@@ -159,7 +159,7 @@ name = "Shivam Singhal"
 link = "https://x.com/shivam_310"
 
 [[people]]
-picture = "images/people/siri.webp"
+picture = "images/alumni/siri.webp"
 github = "https://github.com/siripr4"
 name = "Siri PR"
 link = "https://www.linkedin.com/in/siripr/"
